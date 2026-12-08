@@ -1,0 +1,12 @@
+01640cdf7992e44d2be68860cac31334 *DESCRIPTION
+efcdd29d177afc35968edddfddafd916 *LICENSE
+fbdd17a65229745a36da81ccb550a1d5 *NAMESPACE
+aa84528b4b98f045b35c6e3514f6259e *R/RcppExports.R
+84a80a18410f22bfb60bdb6a84b994dd *R/emeans.R
+21c9401b8c07f38d762ade4612fc4ffe *build/partial.rdb
+0ab43bfcbdc0175014c2c8c72e8b1417 *man/emeans.Rd
+75982be0c7b579b3125f18838eb96831 *man/predict.emeans.Rd
+2b27a842b72e927e00c33b0dfdd2cd99 *src/Makevars
+f53cf80ffe7b0bef8fb06a7496e28aa4 *src/RcppExports.cpp
+6344e81f2953854565a92466016fd24b *src/emeans.cpp
+1c8dc1a6f5b31c98973d6e456a599a9b *tests/test-emeans.R

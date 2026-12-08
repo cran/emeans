@@ -1,0 +1,19 @@
+Package: emeans
+Type: Package
+Title: Mini-Batch k-Means Clustering by e-Means
+Version: 0.1.0
+Authors@R: person("Minh Long", "Nguyen", email = "edelweiss611428@gmail.com", role = c("aut", "cre", "cph"))
+Description: Fast k-means clustering by e-means (Bessa et al. (2026)
+    <doi:10.48550/arXiv.2611.09501>), mini-batch k-means with exponential
+    moving averages of the per-cluster counts and sums. Implemented in 'C++'.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Imports: Rcpp, stats
+LinkingTo: Rcpp
+Config/roxygen2/version: 8.1.0
+NeedsCompilation: yes
+Packaged: 2026-11-15 13:37:50 UTC; miniedelweiss
+Author: Minh Long Nguyen [aut, cre, cph]
+Maintainer: Minh Long Nguyen <edelweiss611428@gmail.com>
+Repository: CRAN
+Date/Publication: 2026-12-08 10:30:14 UTC
